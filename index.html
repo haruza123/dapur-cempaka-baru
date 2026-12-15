@@ -28,13 +28,20 @@
     />
     <meta
       property="og:image"
-      content="https://http://dapurcempaka.com/.netlify.app/Asset/logokirimnonlatar.jpg"
+      content="https://dapurcempaka.com/Asset/og-image.jpg"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Toko Dapur Cempaka di Ciputat Timur" />
     <meta
       property="og:url"
-      content="https://http://dapurcempaka.com/.netlify.app/"
+      content="https://dapurcempaka.com/"
     />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Dapur Cempaka" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://dapurcempaka.com/" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,14 +52,15 @@
     />
 
     <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" type="image/jpeg" href="Asset/logokirimnonlatar.jpg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="Asset/favicon-48.png" />
+    <link rel="apple-touch-icon" href="Asset/apple-touch-icon.png" />
   </head>
   <body>
     <!-- HEADER -->
     <header class="header">
       <div class="container header-inner">
         <a href="#hero" class="logo">
-          <img src="Asset/logokirimnonlatar.jpg" class="logo-img" />
+          <img src="Asset/logo.webp" class="logo-img" alt="Logo Dapur Cempaka" width="43" height="40" />
           <span>Dapur Cempaka</span>
         </a>
 
@@ -80,7 +88,7 @@
 
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">Sejak 1982 • Halal MUI & PIRT</p>
+          <p class="eyebrow">Sejak 1982 • Bersertifikat Halal</p>
           <h1>
             Dapur Cempaka
             <span>Ahlinya kue tradisional, snack box & tumpeng</span>
@@ -117,8 +125,8 @@
               <small>Resep turun-temurun</small>
             </div>
             <div>
-              <strong>100% Halal</strong>
-              <small>Bersertifikat MUI</small>
+              <strong>Bersertifikat Halal</strong>
+              <small>BPJPH • 149 produk</small>
             </div>
             <div>
               <strong>Higienis</strong>
@@ -142,7 +150,7 @@
       <div class="container trust-grid">
         <div class="trust-item">🏆 Berdiri Sejak 1982</div>
         <div class="trust-item">🍰 100+ Menu Tradisional</div>
-        <div class="trust-item">🕌 Halal MUI</div>
+        <div class="trust-item">🕌 Bersertifikat Halal</div>
         <div class="trust-item">📜 Izin PIRT</div>
       </div>
     </section>
@@ -180,6 +188,42 @@
             </div>
           </div>
         </div>
+        <aside class="halal-card" aria-label="Sertifikat Halal">
+          <div class="halal-card-top">
+            <img
+              src="Asset/halal-logo.webp"
+              alt="Logo Halal Indonesia"
+              class="halal-logo"
+              width="60"
+              height="106"
+              loading="lazy"
+            />
+            <div>
+              <p class="halal-label">Bersertifikat Halal BPJPH</p>
+              <p class="halal-number">ID36110084950161126</p>
+              <p class="halal-meta">149 produk • Terbit 9 November 2026</p>
+            </div>
+          </div>
+          <div class="halal-card-bottom">
+            <img
+              src="Asset/halal-qr.png"
+              alt="QR code verifikasi sertifikat halal Dapur Cempaka"
+              class="halal-qr"
+              width="96"
+              height="96"
+              loading="lazy"
+            />
+            <div class="halal-actions">
+              <a
+                href="https://bpjph.halal.go.id/sertifikat/sertifikat?filter[NoSertifikat]=ID36110084950161126&amp;filter[IDReg]=f65ffcca-cd8b-51a3-b855-19c0c700b668"
+                target="_blank"
+                rel="noopener"
+                class="halal-link"
+                >Cek keaslian di BPJPH ↗</a
+              >
+            </div>
+          </div>
+        </aside>
         <!-- <div class="about-image">
           <img
             src="https://images.unsplash.com/photo-1556910103-1c02745aae4d"
@@ -207,7 +251,7 @@
             <!-- <span class="product-tag">Favorit</span> -->
             <div class="product-image">
               <img
-                src="Asset/tampah&nampan.png"
+                src="Asset/tampah-nampan.webp"
                 alt="Kue tampah dan hantaran Dapur Cempaka"
                 loading="lazy"
               />
@@ -231,7 +275,7 @@
             <!-- <span class="product-tag">Praktis</span> -->
             <div class="product-image">
               <img
-                src="Asset/Kue_kotak.png"
+                src="Asset/kue-kotak.webp"
                 alt="Snack Box (Kue Kotak)"
                 loading="lazy"
               />
@@ -254,7 +298,7 @@
             <!-- <span class="product-tag">Institusi</span> -->
             <div class="product-image">
               <img
-                src="Asset/Tumpeng.png"
+                src="Asset/tumpeng.webp"
                 alt="Tumpeng & Nasi Kotak"
                 loading="lazy"
               />
@@ -278,7 +322,7 @@
             <!-- <span class="product-tag">Tahan Lama</span> -->
             <div class="product-image">
               <img
-                src="Asset/Lauk.png"
+                src="Asset/lauk.webp"
                 alt="Lauk Kering & Kue Kering"
                 loading="lazy"
               />
@@ -427,7 +471,7 @@
       <div class="container">
         <p><strong>Dapur Cempaka</strong></p>
         <p class="security-note">
-          Website resmi • Domain dikelola secara profesional
+          PT Cempaka Deshma Saudara • Sertifikat Halal No. ID36110084950161126
         </p>
         <p>© 2026 Dapur Cempaka</p>
       </div>

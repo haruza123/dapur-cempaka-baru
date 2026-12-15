@@ -219,8 +219,7 @@ a {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(135deg, rgba(4, 108, 78, 0.9), rgba(4, 108, 78, 0.65)),
-    url("https://images.unsplash.com/photo-1604908177522-402c64c3c59f");
+    linear-gradient(135deg, rgba(4, 108, 78, 0.9), rgba(4, 108, 78, 0.65));
   background-size: cover;
   background-position: center;
   filter: saturate(1.05);
@@ -329,7 +328,7 @@ a {
   height: 240px;
   background:
     linear-gradient(135deg, rgba(4, 108, 78, 0.75), rgba(4, 108, 78, 0.55)),
-    url(asset/asset.png);
+    url("Asset/toko.webp");
   background-size: cover;
   background-position: center;
 }
@@ -427,6 +426,75 @@ a {
 .about-badge small {
   display: block;
   opacity: 0.85;
+}
+
+/* HALAL */
+.halal-card {
+  width: 340px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+.halal-card-top {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.halal-logo {
+  width: 60px;
+  height: auto;
+  flex-shrink: 0;
+}
+.about .halal-card p {
+  margin: 0;
+}
+.halal-label {
+  font-weight: 600;
+  color: #1f2a24;
+}
+.halal-number {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: var(--emerald);
+  margin-top: 4px !important;
+}
+.halal-meta {
+  font-size: 13px;
+  color: #5b6660 !important;
+  margin-top: 2px !important;
+}
+.halal-card-bottom {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding-top: 18px;
+}
+.halal-qr {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+}
+.halal-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.halal-link {
+  font-size: 14px;
+  color: var(--emerald);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .halal-card {
+    width: 100%;
+  }
 }
 
 /* PRODUCTS */
